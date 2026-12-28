@@ -284,6 +284,15 @@
             background: linear-gradient(90deg, transparent, rgba(29, 155, 240, 0.05), transparent);
         }
 
+        .discord:hover {
+            border-color: #7289DA;
+            color: #7289DA;
+        }
+
+        .discord:hover::before {
+            background: linear-gradient(90deg, transparent, rgba(29, 155, 240, 0.05), transparent);
+        }
+
         .instagram:hover {
             border-color: #e4405f;
             color: #e4405f;
